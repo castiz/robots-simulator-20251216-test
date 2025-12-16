@@ -27,7 +27,7 @@ The robot then receives a number of instructions, at which point the testing fac
 
 ### Running the tests
 
-Feel free to leverage you IDE to run your junit tests.  Alternative you can run all the tests by entering the following in your terminal:
+Feel free to leverage your IDE to run your junit tests.  Alternative you can run all the tests by entering the following in your terminal:
 
 ```sh
 $ ./gradlew test
